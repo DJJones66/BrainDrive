@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "kind": "decisions",
+      "path": "decisions/decisions.md",
+      "sha256": "48de70d88c8190fb98c4f3d7b04453535905e9696b48b902fdd72ec7be946d3b",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "implementation_plan",
+      "path": "plans/implementation/implementation-plan.md",
+      "sha256": "85fa5b4e0b6715299cbf8ba8b915458a2e1cceb892cfd147c090874c557ab7cf",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "test_plan",
+      "path": "plans/testing/test-plan.md",
+      "sha256": "c66dd56e6416492383c548773073e9cde629f214930fa3eb968d63700719de67",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "verification_plan",
+      "path": "plans/verification/verification-plan.md",
+      "sha256": "5df074fb30234a67ac62acb6eee80a2f295a3b5c9265782cd891e2d68c0eedfb",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "milestone_prompt_pack",
+      "path": "prompts/milestone-prompts.md",
+      "sha256": "d95a688b876ff336aed629f32708b03cb28a0e7d78661dd540b909965232388a",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "documentation_report",
+      "path": "reports/documentation-report.json",
+      "sha256": "b9bd0b10c4270ffdadca6cf5e47e83fd5a29bf3cb73cb938c8f09fd4af65668c",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "final_handoff",
+      "path": "reports/final-handoff.md",
+      "sha256": "bf80b7511b2df871d9471db11e75851f2c54a12e5ce2d7808d4d7c957fc369f6",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "verification_report",
+      "path": "reports/verification-report.json",
+      "sha256": "fee0ffa4f480e1098f49723e5bcd0e679486492659064131b3f7a622cfd3f513",
+      "source": "validated-final-lineage"
+    },
+    {
+      "kind": "engineering_specification",
+      "path": "specifications/specification.md",
+      "sha256": "e625f28a8e36b2185beb1eb758479613248ed17cdbd88dfc4a94f6b7e036d9b7",
+      "source": "validated-final-lineage"
+    }
+  ],
+  "project": "BrainDrive",
+  "result_commit": "13391d7e5daabdfdfd71d94a1c37ecd8794d9f3b",
+  "result_commit_role": "verified_pre_blueprint_input",
+  "schema_version": 1
+}
